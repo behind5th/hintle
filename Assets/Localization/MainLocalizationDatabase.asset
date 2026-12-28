@@ -1,0 +1,787 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f52b6f75ff6800b41a867eae2d86f484, type: 3}
+  m_Name: MainLocalizationDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizationDatabase
+  entries:
+  - Key: common.cancel
+    Translations:
+    - LanguageCode: en
+      Text: CANCEL
+    - LanguageCode: it
+      Text: ANNULLA
+  - Key: common.reset
+    Translations:
+    - LanguageCode: en
+      Text: RESET
+    - LanguageCode: it
+      Text: RIPRISTINA
+  - Key: common.confirm
+    Translations:
+    - LanguageCode: en
+      Text: CONFIRM
+    - LanguageCode: it
+      Text: CONFERMA
+  - Key: common.apply
+    Translations:
+    - LanguageCode: en
+      Text: APPLY
+    - LanguageCode: it
+      Text: APPLICA
+  - Key: common.discard
+    Translations:
+    - LanguageCode: en
+      Text: DISCARD
+    - LanguageCode: it
+      Text: SCARTA
+  - Key: common.save
+    Translations:
+    - LanguageCode: en
+      Text: SAVE
+    - LanguageCode: it
+      Text: SALVA
+  - Key: calculator.error
+    Translations:
+    - LanguageCode: en
+      Text: Error
+    - LanguageCode: it
+      Text: Errore
+  - Key: calculator.syntax_error
+    Translations:
+    - LanguageCode: en
+      Text: Syntax Error!
+    - LanguageCode: it
+      Text: Errore Sintassi!
+  - Key: calculator.undefined
+    Translations:
+    - LanguageCode: en
+      Text: Undefined
+    - LanguageCode: it
+      Text: Indefinito
+  - Key: calculator.invalid_mod
+    Translations:
+    - LanguageCode: en
+      Text: Invalid Modulo
+    - LanguageCode: it
+      Text: Modulo non valido
+  - Key: calculator.input_limit
+    Translations:
+    - LanguageCode: en
+      Text: Input Limit!
+    - LanguageCode: it
+      Text: Spazio Limite!
+  - Key: calculator.true
+    Translations:
+    - LanguageCode: en
+      Text: TRUE
+    - LanguageCode: it
+      Text: VERO
+  - Key: calculator.false
+    Translations:
+    - LanguageCode: en
+      Text: FALSE
+    - LanguageCode: it
+      Text: FALSO
+  - Key: game.swipe.left_label
+    Translations:
+    - LanguageCode: en
+      Text: Keyboard
+    - LanguageCode: it
+      Text: Tastierino
+  - Key: game.swipe.spacer
+    Translations:
+    - LanguageCode: en
+      Text: Swipe to change
+    - LanguageCode: it
+      Text: Scorri per cambiare
+  - Key: game.swipe.right_label
+    Translations:
+    - LanguageCode: en
+      Text: Calculator
+    - LanguageCode: it
+      Text: Calcolatrice
+  - Key: endgame.game_over
+    Translations:
+    - LanguageCode: en
+      Text: GAME OVER
+    - LanguageCode: it
+      Text: PARTITA TERMINATA
+  - Key: endgame.won
+    Translations:
+    - LanguageCode: en
+      Text: YOU WON!
+    - LanguageCode: it
+      Text: HAI VINTO!
+  - Key: endgame.lost
+    Translations:
+    - LanguageCode: en
+      Text: YOU LOST!
+    - LanguageCode: it
+      Text: HAI PERSO!
+  - Key: endgame.subtitle_won
+    Translations:
+    - LanguageCode: en
+      Text: Congratulations, code deciphered.
+    - LanguageCode: it
+      Text: Complimenti, codice decifrato.
+  - Key: endgame.subtitle_lost
+    Translations:
+    - LanguageCode: en
+      Text: Too bad, better luck next time.
+    - LanguageCode: it
+      Text: "Peccato, sar\xE0 per la prossima volta."
+  - Key: endgame.summary_title
+    Translations:
+    - LanguageCode: en
+      Text: GAME SUMMARY
+    - LanguageCode: it
+      Text: RIEPILOGO PARTITA
+  - Key: endgame.secret_code
+    Translations:
+    - LanguageCode: en
+      Text: SECRET CODE
+    - LanguageCode: it
+      Text: CODICE SEGRETO
+  - Key: endgame.attempts
+    Translations:
+    - LanguageCode: en
+      Text: ATTEMPTS
+    - LanguageCode: it
+      Text: TENTATIVI
+  - Key: endgame.combinations
+    Translations:
+    - LanguageCode: en
+      Text: POSSIBLE COMBINATIONS
+    - LanguageCode: it
+      Text: COMBINAZIONI POSSIBILI
+  - Key: endgame.description_win_fast
+    Translations:
+    - LanguageCode: en
+      Text: WOW! That was quick! You cracked the code in no time!
+    - LanguageCode: it
+      Text: "WOW! Che velocit\xE0! Hai decifrato il codice in un batter d'occhio!"
+  - Key: endgame.description_win_lucky
+    Translations:
+    - LanguageCode: en
+      Text: Lady Luck was on your side! You only had a {0}% chance of getting it right!
+    - LanguageCode: it
+      Text: "La fortuna ti ha dato una bella mano! Avevi solo il {0}% di possibilit\xE0 di indovinare!"
+  - Key: endgame.description_win_last
+    Translations:
+    - LanguageCode: en
+      Text: Phew! You won by the skin of your teeth! One more failed guess and it would've been over!
+    - LanguageCode: it
+      Text: Wooh! Hai vinto sul filo di lana! Un altro tentativo e sarebbe finita!
+  - Key: endgame.description_win_certain
+    Translations:
+    - LanguageCode: en
+      Text: No luck needed, just logic and deduction! You narrowed it down to the only possible code!
+    - LanguageCode: it
+      Text: Niente fortuna, solo intuito e logica! Hai ricostruito il codice senza lasciare alternative!
+  - Key: endgame.description_win_style
+    Translations:
+    - LanguageCode: en
+      Text: You kept your cool and pieced all the clues together. Nicely done!
+    - LanguageCode: it
+      Text: Hai saputo mantenere la calma e mettere insieme tutti gli indizi. Bel lavoro!
+  - Key: endgame.description_lost_lucky
+    Translations:
+    - LanguageCode: en
+      Text: Lady Luck wasn't on your side this time. You were down to just a {0}% chance of cracking the code!
+    - LanguageCode: it
+      Text: "Stavolta la fortuna non ti ha sorriso. Ti restava solo il {0}% di possibilit\xE0 di indovinare!"
+  - Key: endgame.description_lost_standard
+    Translations:
+    - LanguageCode: en
+      Text: The clues were there, but the code remained a mystery. Better luck next time!
+    - LanguageCode: it
+      Text: "Gli indizi erano l\xEC, ma il codice \xE8 rimasto un mistero. La prossima volta andr\xE0 meglio!"
+  - Key: endgame.resume
+    Translations:
+    - LanguageCode: en
+      Text: REVIEW GAME
+    - LanguageCode: it
+      Text: REVISIONA PARTITA
+  - Key: endgame.restart
+    Translations:
+    - LanguageCode: en
+      Text: NEW GAME
+    - LanguageCode: it
+      Text: NUOVA PARTITA
+  - Key: settings.title
+    Translations:
+    - LanguageCode: en
+      Text: SETTINGS
+    - LanguageCode: it
+      Text: IMPOSTAZIONI
+  - Key: settings.language.title
+    Translations:
+    - LanguageCode: en
+      Text: LANGUAGE
+    - LanguageCode: it
+      Text: LINGUA
+  - Key: settings.appearance.title
+    Translations:
+    - LanguageCode: en
+      Text: APPEARANCE
+    - LanguageCode: it
+      Text: ASPETTO
+  - Key: settings.appearance.theme.title
+    Translations:
+    - LanguageCode: en
+      Text: Theme
+    - LanguageCode: it
+      Text: Tema
+  - Key: settings.appearance.theme.dark
+    Translations:
+    - LanguageCode: en
+      Text: Dark
+    - LanguageCode: it
+      Text: Scuro
+  - Key: settings.appearance.theme.light
+    Translations:
+    - LanguageCode: en
+      Text: Light
+    - LanguageCode: it
+      Text: Chiaro
+  - Key: settings.appearance.format.title
+    Translations:
+    - LanguageCode: en
+      Text: Hint Format
+    - LanguageCode: it
+      Text: Formato Indizi
+  - Key: settings.appearance.format.classic
+    Translations:
+    - LanguageCode: en
+      Text: Classic
+    - LanguageCode: it
+      Text: Classico
+  - Key: settings.appearance.format.math
+    Translations:
+    - LanguageCode: en
+      Text: Math
+    - LanguageCode: it
+      Text: Matematico
+  - Key: settings.accessibility.title
+    Translations:
+    - LanguageCode: en
+      Text: ACCESSIBILITY
+    - LanguageCode: it
+      Text: "ACCESSIBILIT\xC0"
+  - Key: settings.accessibility.palette.title
+    Translations:
+    - LanguageCode: en
+      Text: Alternative Feedback Palette
+    - LanguageCode: it
+      Text: Tavolozza di Feedback Alternativa
+  - Key: settings.accessibility.palette.description
+    Translations:
+    - LanguageCode: en
+      Text: Use custom or color vision friendly feedback colors.
+    - LanguageCode: it
+      Text: Utilizza colori di feedback personalizzati o adatti a chi ha problemi di percezione cromatica.
+  - Key: settings.accessibility.editor.title
+    Translations:
+    - LanguageCode: en
+      Text: CUSTOMIZE COLORS
+    - LanguageCode: it
+      Text: PERSONALIZZA COLORI
+  - Key: settings.accessibility.editor.manual
+    Translations:
+    - LanguageCode: en
+      Text: Manual
+    - LanguageCode: it
+      Text: Manuale
+  - Key: settings.accessibility.editor.colorblind
+    Translations:
+    - LanguageCode: en
+      Text: Colorblind
+    - LanguageCode: it
+      Text: Daltonismo
+  - Key: settings.accessibility.editor.preview.circle
+    Translations:
+    - LanguageCode: en
+      Text: CIRCLE
+    - LanguageCode: it
+      Text: CERCHIO
+  - Key: settings.accessibility.editor.preview.triangle
+    Translations:
+    - LanguageCode: en
+      Text: TRIANGLE
+    - LanguageCode: it
+      Text: TRIANGOLO
+  - Key: settings.accessibility.editor_options.circle
+    Translations:
+    - LanguageCode: en
+      Text: Circle
+    - LanguageCode: it
+      Text: Cerchio
+  - Key: settings.accessibility.editor_options.triangle
+    Translations:
+    - LanguageCode: en
+      Text: Triangle
+    - LanguageCode: it
+      Text: Triangolo
+  - Key: settings.accessibility.editor_options.color_picker
+    Translations:
+    - LanguageCode: en
+      Text: Choose color
+    - LanguageCode: it
+      Text: Scegli colore
+  - Key: settings.feedback.title
+    Translations:
+    - LanguageCode: en
+      Text: FEEDBACK
+    - LanguageCode: it
+      Text: EFFETTI
+  - Key: settings.feedback.sound.title
+    Translations:
+    - LanguageCode: en
+      Text: Sound Effects
+    - LanguageCode: it
+      Text: Effetti Sonori
+  - Key: settings.feedback.sound.description
+    Translations:
+    - LanguageCode: en
+      Text: Play sound during game interactions.
+    - LanguageCode: it
+      Text: Riproduci un suono durante le interazioni di gioco.
+  - Key: settings.feedback.volume.title
+    Translations:
+    - LanguageCode: en
+      Text: Sound Effects Volume
+    - LanguageCode: it
+      Text: Volume Effetti Sonori
+  - Key: settings.feedback.vibration.title
+    Translations:
+    - LanguageCode: en
+      Text: Haptic Feedback
+    - LanguageCode: it
+      Text: Feedback Aptico
+  - Key: settings.feedback.vibration.description
+    Translations:
+    - LanguageCode: en
+      Text: Vibrate on supported devices during game interactions.
+    - LanguageCode: it
+      Text: Vibrazione sui dispositivi supportati durante le interazioni di gioco.
+  - Key: settings.version
+    Translations:
+    - LanguageCode: en
+      Text: Version 1.0.0
+    - LanguageCode: it
+      Text: Versione 1.0.0
+  - Key: settings.reset.title
+    Translations:
+    - LanguageCode: en
+      Text: RESET SETTINGS
+    - LanguageCode: it
+      Text: RIPRISTINA IMPOSTAZIONI
+  - Key: settings.reset.description
+    Translations:
+    - LanguageCode: en
+      Text: Restore all settings to their default values.
+    - LanguageCode: it
+      Text: Ripristina tutte le impostazioni ai valori predefiniti.
+  - Key: settings.reset.button
+    Translations:
+    - LanguageCode: en
+      Text: Restore Defaults
+    - LanguageCode: it
+      Text: Ripristina impostazioni predefinite
+  - Key: help.common.example
+    Translations:
+    - LanguageCode: en
+      Text: EXAMPLE
+    - LanguageCode: it
+      Text: ESEMPIO
+  - Key: help.title
+    Translations:
+    - LanguageCode: en
+      Text: HOW TO PLAY
+    - LanguageCode: it
+      Text: COME SI GIOCA
+  - Key: help.introduction
+    Translations:
+    - LanguageCode: en
+      Text: 'Welcome to Hintle!
+
+
+        Your goal is to discover the secret 5-digit code using logic, deduction and the clues revealed after each attempt.
+
+
+        Think carefully, connect the clues and see if you can crack the code!'
+    - LanguageCode: it
+      Text: "Benvenuto su Hintle!\n\nIl tuo obiettivo \xE8 scoprire il codice segreto di 5 cifre usando logica, deduzione e gli indizi rivelati dopo ogni tentativo.\n\nRagiona attentamente, collega gli indizi e prova a decifrare il codice!"
+  - Key: help.objective.title
+    Translations:
+    - LanguageCode: en
+      Text: GOAL
+    - LanguageCode: it
+      Text: OBIETTIVO
+  - Key: help.objective.description
+    Translations:
+    - LanguageCode: en
+      Text: Your goal is to guess a secret 5-digit code. Each digit is unique, and the first digit cannot be 0.
+    - LanguageCode: it
+      Text: "Il tuo obiettivo \xE8 indovinare un codice segreto di 5 cifre. Ogni cifra \xE8 diversa dalle altre e la prima cifra non pu\xF2 essere 0."
+  - Key: help.objective.example.valid
+    Translations:
+    - LanguageCode: en
+      Text: All digits are different and the first digit is not 0.
+    - LanguageCode: it
+      Text: "Tutte le cifre sono diverse e la prima cifra non \xE8 0."
+  - Key: help.objective.example.invalid_1
+    Translations:
+    - LanguageCode: en
+      Text: Is invalid because the digit 1 is repeated.
+    - LanguageCode: it
+      Text: "Non \xE8 valido perch\xE9 la cifra 1 \xE8 ripetuta."
+  - Key: help.objective.example.invalid_2
+    Translations:
+    - LanguageCode: en
+      Text: Is invalid because the first digit is 0.
+    - LanguageCode: it
+      Text: "Non \xE8 valido perch\xE9 la prima cifra \xE8 0."
+  - Key: help.attempts.title
+    Translations:
+    - LanguageCode: en
+      Text: ATTEMPTS
+    - LanguageCode: it
+      Text: TENTATIVI
+  - Key: help.attempts.description
+    Translations:
+    - LanguageCode: en
+      Text: You have 8 attempts to discover the secret code. Your first attempt is made without any clues. After each incorrect attempt, a new clue is revealed to help you narrow down the possibilities.
+    - LanguageCode: it
+      Text: "Hai a disposizione 8 tentativi per scoprire il codice segreto. Il primo tentativo viene effettuato senza alcun indizio. Dopo ogni tentativo errato, viene rivelato un nuovo indizio per aiutarti a restringere le possibilit\xE0."
+  - Key: help.attempts.example.first_guess
+    Translations:
+    - LanguageCode: en
+      Text: Enter your first guess
+    - LanguageCode: it
+      Text: Inserisci il tuo primo tentativo
+  - Key: help.attempts.example.incorrect_guess
+    Translations:
+    - LanguageCode: en
+      Text: Incorrect guess
+    - LanguageCode: it
+      Text: Tentativo errato
+  - Key: help.attempts.example.clue_revealed
+    Translations:
+    - LanguageCode: en
+      Text: A clue is revealed
+    - LanguageCode: it
+      Text: Viene rivelato un indizio
+  - Key: help.attempts.example.second_guess
+    Translations:
+    - LanguageCode: en
+      Text: Use the clue to improve your guess
+    - LanguageCode: it
+      Text: Usa l'indizio per migliorare la tua ipotesi
+  - Key: help.attempts.example.another_clue_revealed
+    Translations:
+    - LanguageCode: en
+      Text: Another clue is revealed
+    - LanguageCode: it
+      Text: Viene svelato un altro indizio
+  - Key: help.attempts.example.third_guess
+    Translations:
+    - LanguageCode: en
+      Text: Keep narrowing dow the possibilities
+    - LanguageCode: it
+      Text: "Continua a restringere le possibilit\xE0"
+  - Key: help.attempts.example.continuation
+    Translations:
+    - LanguageCode: en
+      Text: ... and so on, up to 8 attempts and 7 clues.
+    - LanguageCode: it
+      Text: "... e cos\xEC via, fino a 8 tentativi e 7 indizi."
+  - Key: help.clues.title
+    Translations:
+    - LanguageCode: en
+      Text: CLUES
+    - LanguageCode: it
+      Text: INDIZI
+  - Key: help.clues.description
+    Translations:
+    - LanguageCode: en
+      Text: 'After each incorrect attempt, a new clue is revealed. Clues provide information about the secret code through mathematical properties, relationships between digits and numerical conditions.
+
+        Each clue helps you narrow down the possible codes. Remember: all revealed clues remain available, so use them together to find the solution!'
+    - LanguageCode: it
+      Text: "Dopo ogni tentativo errato viene rivelato un nuovo indizio. Gli indizi forniscono informazioni sul codice segreto attraverso propriet\xE0 matematiche, relazioni tra le cifre e condizioni numeriche.\nOgni indizio ti aiuta a restringere i codici possibili. Ricorda: tutti gli indizi rivelati rimangono disponibili, quindi utilizzali insieme per trovare la soluzione!"
+  - Key: help.clues.example.clue
+    Translations:
+    - LanguageCode: en
+      Text: The sum of the code's digits is 19.
+    - LanguageCode: it
+      Text: "La somma delle cifre del codice \xE8 19."
+  - Key: help.clues.example.question
+    Translations:
+    - LanguageCode: en
+      Text: What does it mean?
+    - LanguageCode: it
+      Text: Che cosa significa?
+  - Key: help.clues.example.meaning
+    Translations:
+    - LanguageCode: en
+      Text: The five digits of the secret code add up to 19.
+    - LanguageCode: it
+      Text: "La somma delle cinque cifre del codice segreto \xE8 19."
+  - Key: help.clues.example.code_example.title
+    Translations:
+    - LanguageCode: en
+      Text: Example Code
+    - LanguageCode: it
+      Text: Codice di Esempio
+  - Key: help.clues.example.code_example.code_example.valid_report
+    Translations:
+    - LanguageCode: en
+      Text: This code satisfies the clue.
+    - LanguageCode: it
+      Text: Questo codice soddisfa l'indizio.
+  - Key: help.clues.example.code_example.code_example.invalid_report
+    Translations:
+    - LanguageCode: en
+      Text: This code does not satisfy the clue.
+    - LanguageCode: it
+      Text: Questo codice non soddisfa l'indizio.
+  - Key: help.circles_triangles.title
+    Translations:
+    - LanguageCode: en
+      Text: CIRCLES & TRIANGLES
+    - LanguageCode: it
+      Text: CERCHI & TRIANGOLI
+  - Key: help.circles_triangles.description
+    Translations:
+    - LanguageCode: en
+      Text: 'After your 6th and 7th attempts, you receive additional feedback to help you evaluate your guess.
+
+        Circles indicate digits that are in the correct position, while triangles indicate digits that are part of the secret code but are in the wrong position.'
+    - LanguageCode: it
+      Text: 'Dopo il sesto e il settimo tentativo, ricevi un feedback aggiuntivo per aiutarti a valutare la tua combinazione.
+
+        I cerchi indicano le cifre nella posizione corretta, mentre i triangoli indicano le cifre presenti nel codice segreto ma nella posizione sbagliata.'
+  - Key: help.circles_triangles.example.secret_code
+    Translations:
+    - LanguageCode: en
+      Text: SECRET CODE
+    - LanguageCode: it
+      Text: CODICE SEGRETO
+  - Key: help.circles_triangles.example.code.attempt
+    Translations:
+    - LanguageCode: en
+      Text: YOUR ATTEMPT
+    - LanguageCode: it
+      Text: IL TUO TENTATIVO
+  - Key: help.circles_triangles.example.legend.blue_description
+    Translations:
+    - LanguageCode: en
+      Text: 'Correct Position '
+    - LanguageCode: it
+      Text: Posizione Corretta
+  - Key: help.circles_triangles.example.legend.orange_description
+    Translations:
+    - LanguageCode: en
+      Text: Wrong Position
+    - LanguageCode: it
+      Text: Posizione Errata
+  - Key: help.tools.title
+    Translations:
+    - LanguageCode: en
+      Text: TOOLS
+    - LanguageCode: it
+      Text: STRUMENTI
+  - Key: help.tools.calculator.title
+    Translations:
+    - LanguageCode: en
+      Text: Calculator
+    - LanguageCode: it
+      Text: Calcolatrice
+  - Key: help.tools.calculator.description
+    Translations:
+    - LanguageCode: en
+      Text: 'Hintle includes a built-in calculator to help you work with numerical clues and check your calculations.
+
+        You can open it at any time by swiping on the game screen, without leaving your current game.'
+    - LanguageCode: it
+      Text: 'Hintle include una calcolatrice integrata che ti aiuta a gestire gli indizi numerici e a verificare i tuoi calcoli.
+
+        Puoi aprirla in qualsiasi momento facendo scorrere il dito sullo schermo di gioco, senza dover interrompere la partita in corso.'
+  - Key: help.tools.calculator.example.calculator.display.expression
+    Translations:
+    - LanguageCode: en
+      Text: Your expression...
+    - LanguageCode: it
+      Text: La tua espressione...
+  - Key: help.tools.calculator.example.swipe_open
+    Translations:
+    - LanguageCode: en
+      Text: Swipe to open
+    - LanguageCode: it
+      Text: Scorri per aprire
+  - Key: help.tools.calculator.example.advise
+    Translations:
+    - LanguageCode: en
+      Text: Calculate without leaving your game.
+    - LanguageCode: it
+      Text: Calcola senza uscire dal gioco.
+  - Key: help.tools.marking.title
+    Translations:
+    - LanguageCode: en
+      Text: Marking
+    - LanguageCode: it
+      Text: Marcatura
+  - Key: help.tools.marking.description
+    Translations:
+    - LanguageCode: en
+      Text: 'You can tap any digit in a previous attempt to cycle through three marking states: its original appearance, the Circle color and the Triangle color.
+
+        Use these colors to keep track of useful digits and organize your deductions. You can also use the reset button beside an attempt to clear all its markings.'
+    - LanguageCode: it
+      Text: 'Puoi toccare qualsiasi cifra di un tentativo precedente per alternare tre stati: il suo aspetto originale, il colore dei Cerchi e il colore dei Triangoli.
+
+        Usa questi colori per tenere traccia delle cifre utili e organizzare le tue deduzioni. Puoi anche utilizzare il pulsante di reset accanto a un tentativo per cancellare tutte le sue evidenziazioni.'
+  - Key: help.tools.marking.example.attempt.title
+    Translations:
+    - LanguageCode: en
+      Text: Tap a digit to change its marking
+    - LanguageCode: it
+      Text: Tocca una cifra per modificarne la marcatura
+  - Key: help.tools.marking.example.legend.circle
+    Translations:
+    - LanguageCode: en
+      Text: Circle Color
+    - LanguageCode: it
+      Text: Colore del Cerchio
+  - Key: help.tools.marking.example.legend.triangle
+    Translations:
+    - LanguageCode: en
+      Text: Triangle Color
+    - LanguageCode: it
+      Text: Colore del Triangolo
+  - Key: help.tools.marking.example.legend.reset
+    Translations:
+    - LanguageCode: en
+      Text: Reset button clears all markings in the row
+    - LanguageCode: it
+      Text: Il tasto ripristino cancella le indicazioni nella riga
+  - Key: help.tools.marking.example.cycle
+    Translations:
+    - LanguageCode: en
+      Text: "The marking cycle is: Original \u2192 Circle \u2192 Triangle \u2192 Original"
+    - LanguageCode: it
+      Text: "Il ciclo di marcatura \xE8: Originale \u2192 Cerchio \u2192 Triangolo \u2192 Originale"
+  - Key: help.tools.numbers.title
+    Translations:
+    - LanguageCode: en
+      Text: Used Numbers
+    - LanguageCode: it
+      Text: Numeri utilizzati
+  - Key: help.tools.numbers.description
+    Translations:
+    - LanguageCode: en
+      Text: 'The number keypad highlights digits that have already been used in submitted attempts.
+
+        This helps you keep track of the numbers you''ve tried and quickly see which digits you''ve already included in your guesses.'
+    - LanguageCode: it
+      Text: "La tastiera numerica evidenzia le cifre che sono gi\xE0 state utilizzate nei tentativi inviati.\nQuesto ti aiuta a tenere traccia dei numeri che hai provato e a vedere rapidamente quali cifre hai gi\xE0 incluso nelle tue combinazioni."
+  - Key: help.tools.numbers.example.keyboard.title
+    Translations:
+    - LanguageCode: en
+      Text: Number Keyboard
+    - LanguageCode: it
+      Text: Tastiera numerica
+  - Key: help.tools.numbers.example.legend
+    Translations:
+    - LanguageCode: en
+      Text: Already used in a attempt
+    - LanguageCode: it
+      Text: "Gi\xE0 utilizzato in un tentativo"
+  - Key: help.credit.title
+    Translations:
+    - LanguageCode: en
+      Text: Enjoying Hintle?
+    - LanguageCode: it
+      Text: Ti sta piacendo Hintle?
+  - Key: help.credit.description
+    Translations:
+    - LanguageCode: en
+      Text: Discover more games by behind5th
+    - LanguageCode: it
+      Text: Scopri altri giochi di behind5th
+  - Key: help.credit.button
+    Translations:
+    - LanguageCode: en
+      Text: More games on itch.io
+    - LanguageCode: it
+      Text: Altri giochi su itch.io
+  - Key: color_picker.popup.title
+    Translations:
+    - LanguageCode: en
+      Text: CHOOSE COLOR
+    - LanguageCode: it
+      Text: SCELTA COLORE
+  - Key: color_picker.popup.hex_code
+    Translations:
+    - LanguageCode: en
+      Text: 'HEX Code:'
+    - LanguageCode: it
+      Text: 'Codice Esadecimale:'
+  - Key: color_picker.popup.hue
+    Translations:
+    - LanguageCode: en
+      Text: HUE
+    - LanguageCode: it
+      Text: "TONALIT\xC0"
+  - Key: color_picker.popup.hex
+    Translations:
+    - LanguageCode: en
+      Text: HEX
+    - LanguageCode: it
+      Text: Esadecimale
+  - Key: color_picker.popup.hex_input.placeholder
+    Translations:
+    - LanguageCode: en
+      Text: Enter HEX color...
+    - LanguageCode: it
+      Text: Inserisci codice esadecimale...
+  - Key: color_picker.unsaved.title
+    Translations:
+    - LanguageCode: en
+      Text: UNSAVED CHANGES
+    - LanguageCode: it
+      Text: MODIFICHE NON SALVATE
+  - Key: color_picker.unsaved.description
+    Translations:
+    - LanguageCode: en
+      Text: You have unsaved changes. If you close now, they will be lost.
+    - LanguageCode: it
+      Text: Hai modifiche non salvate. Se chiudi ora, andranno perse.
+  - Key: color_picker.unsaved.buttons.keep_editing
+    Translations:
+    - LanguageCode: en
+      Text: KEEP EDITING
+    - LanguageCode: it
+      Text: MODIFICA
+  - Key: reset_confirmation.popup.title
+    Translations:
+    - LanguageCode: en
+      Text: Reset Settings?
+    - LanguageCode: it
+      Text: Ripristino Impostazioni?
+  - Key: reset_confirmation.popup.description
+    Translations:
+    - LanguageCode: en
+      Text: Are you sure you want to restore all settings to their default values? This action cannot be undone
+    - LanguageCode: it
+      Text: "Sei sicuro di voler ripristinare tutte le impostazioni ai valori predefiniti? Questa operazione non pu\xF2 essere annullata."

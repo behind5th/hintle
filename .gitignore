@@ -1,0 +1,53 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# IDE
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# Unity generated files
+*.tmp
+*.bak
+*.orig
+*.pidb.meta
+sysinfo.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Crash reports
+crashlytics-build.properties
+# Unity Version Control
+.plastic/
+
+# Unity temporary build files
+.utmp/
+
+# Unity recovery scenes
+Assets/_Recovery/
+
+# Visual Studio configuration
+.vsconfig
+
+# Unity recovery metadata
+Assets/_Recovery.meta
+
+# Unity Version Control ignore configuration
+ignore.conf

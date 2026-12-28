@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d3736d2229d244498555130ed596ef4, type: 3}
+  m_Name: ButtonPreset_Primary
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonThemePreset
+  darkColors:
+    normal: {r: 0.3019608, g: 0.6392157, b: 1, a: 1}
+    highlighted: {r: 0.4392157, g: 0.70980394, b: 1, a: 1}
+    pressed: {r: 0.20784314, g: 0.53333336, b: 0.8784314, a: 1}
+    selected: {r: 0.4392157, g: 0.70980394, b: 1, a: 1}
+    disabled: {r: 0.25882354, g: 0.27450982, b: 0.3137255, a: 0.5019608}
+  lightColors:
+    normal: {r: 0.15686275, g: 0.47058824, b: 0.8156863, a: 1}
+    highlighted: {r: 0.2627451, g: 0.56078434, b: 0.8784314, a: 1}
+    pressed: {r: 0.11372549, g: 0.39607844, b: 0.70980394, a: 1}
+    selected: {r: 0.2627451, g: 0.56078434, b: 0.8784314, a: 1}
+    disabled: {r: 0.81960785, g: 0.8352941, b: 0.8627451, a: 0.5019608}

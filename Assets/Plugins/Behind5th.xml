@@ -1,0 +1,568 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Behind5th</name>
+    </assembly>
+    <members>
+        <member name="T:Behind5th.Arrays">
+            <summary>Fornisce metodi utili per la manipolazione, l'analisi e la navigazione degli array.</summary>
+        </member>
+        <member name="M:Behind5th.Arrays.IndexOf(System.Int32[],System.Int32)">
+            <summary>Restituisce l'indice della prima occorrenza del valore specificato all'interno dell'array.</summary>
+            <param name="values">L'array da analizzare. Non può essere <c>null</c>.</param>
+            <param name="target">Il valore da cercare.</param>
+            <returns>L'indice della prima occorrenza trovata; in caso contrario <c>-1</c>.</returns>
+            <exception cref="T:System.ArgumentNullException">Se <paramref name="values"/> è <c>null</c>.</exception>
+        </member>
+        <member name="M:Behind5th.Arrays.LastIndexOf(System.Int32[],System.Int32)">
+            <summary>Restituisce l'indice dell'ultima occorrenza del valore specificato all'interno dell'array.</summary>
+            <param name="values">L'array da analizzare. Non può essere <c>null</c>.</param>
+            <param name="target">Il valore da cercare.</param>
+            <returns>L'indice dell'ultima occorrenza trovata; in caso contrario <c>-1</c>.</returns>
+            <exception cref="T:System.ArgumentNullException">Se <paramref name="values"/> è <c>null</c>.</exception>
+        </member>
+        <member name="M:Behind5th.Arrays.EvenQuantity(System.Int32[])">
+            <summary>Conta il numero di valori pari presenti nell'array.</summary>
+            <param name="values">L'array da analizzare.</param>
+            <returns>Il numero di elementi pari presenti nell'array.</returns>
+            <exception cref="T:System.ArgumentNullException">Se <paramref name="values"/> è <c>null</c>.</exception >
+        </member>
+        <member name="M:Behind5th.Arrays.OddQuantity(System.Int32[])">
+            <summary>Conta il numero di valori dispari presenti nell'array.</summary>
+            <param name="values">L'array da analizzare.</param>
+            <returns>Il numero di elementi dispari presenti nell'array.</returns>
+            <exception cref="T:System.ArgumentNullException">Se <paramref name="values"/> è <c>null</c>.</exception >
+        </member>
+        <member name="M:Behind5th.Arrays.ToIntPrefix(System.Int32[],System.Int32)">
+            <summary>Converte le prime cifre dell'array in un numero intero, interpretandole da sinistra verso destra.</summary>
+            <param name="values">L'array contenente le cifre. Non può essere <c>null</c>.</param>
+            <param name="resultLength">Il numero di cifre da utilizzare a partire dall'inizio dell'array.</param>
+            <returns>Il numero ottenuto dalla sequenza di cifre specificata.</returns>
+            <remarks>
+            <strong>Attenzione:</strong> Il metodo presuppone che ogni elemento sia compreso tra <c>0</c> e <c>9</c>.<para/>
+            L’array viene interpretato come sequenza di cifre. La posizione 0 rappresenta la cifra più significativa.<para/>
+            Ad esempio, l'array <c>{ 1, 2, 3, 4 }</c> con <paramref name="resultLength"/> uguale a <c>3</c> produce il valore <c>123</c>.
+            </remarks>
+            <exception cref="T:System.ArgumentNullException">Se <paramref name="values"/> è <c>null</c>.</exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            Se <paramref name="resultLength"/> è minore o uguale a 0 oppure maggiore della lunghezza dell'array.</exception>
+        </member>
+        <member name="M:Behind5th.Arrays.ToIntSuffix(System.Int32[],System.Int32)">
+            <summary>Converte le ultime cifre dell'array in un numero intero.</summary>
+            <param name="values">L'array contenente le cifre. Non può essere <c>null</c>.</param>
+            <param name="resultLength">Il numero di cifre da utilizzare a partire dalla fine dell'array.</param>
+            <returns>Il numero ottenuto dalla sequenza di cifre specificata.</returns>
+            <remarks>
+            <strong>Attenzione:</strong> Il metodo presuppone che ogni elemento sia compreso tra <c>0</c> e <c>9</c>.<para/>
+            Ad esempio, l'array <c>{ 1, 2, 3, 4 }</c> con <paramref name="resultLength"/> uguale a <c>3</c> produce il valore <c>234</c>.</remarks>
+            <exception cref="T:System.ArgumentNullException">Se <paramref name="values"/> è <c>null</c>.</exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            Se <paramref name="resultLength"/> è minore o uguale a 0 oppure maggiore della lunghezza dell'array.</exception>
+        </member>
+        <member name="M:Behind5th.Arrays.ToInt(System.Int32[])">
+            <summary>Converte un array di cifre in un numero intero.</summary>
+            <param name="values">L'array contenente le cifre da convertire. Non può essere <c>null</c>.</param>
+            <returns>Il numero rappresentato dalla sequenza di cifre.</returns>
+            <exception cref="T:System.ArgumentNullException">Se <paramref name="values"/> è <c>null</c>.</exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">Se l'array è vuoto.</exception>
+            <remarks>
+            <strong>Attenzione:</strong> Il metodo presuppone che ogni elemento sia compreso tra <c>0</c> e <c>9</c>.<para/>
+            Equivalente a <see cref="M:Behind5th.Arrays.ToIntPrefix(System.Int32[],System.Int32)"/> con lunghezza pari all'array.<para/>
+            Ad esempio, l'array <c>{ 1, 2, 3, 4 }</c> produce il valore <c>1234</c>.</remarks>
+        </member>
+        <member name="M:Behind5th.Arrays.StringToDigits(System.String)">
+            <summary>Converte una stringa composta da caratteri numerici in un array di cifre.</summary>
+            <param name="code">La stringa da convertire. Non può essere <c>null</c>.</param>
+            <returns>Un array contenente le cifre rappresentate nella stringa.</returns>
+            <exception cref="T:System.ArgumentNullException">Se <paramref name="code"/> è <c>null</c>.</exception>
+            <exception cref="T:System.FormatException">Generata quando la stringa contiene caratteri non numerici.</exception>
+            <remarks>Accetta solo caratteri ASCII tra <c>'0'</c> e <c>'9'</c>.<para/>
+            Ad esempio, la stringa <c>"1234"</c> produce l'array<c> { 1, 2, 3, 4 }</c>.</remarks>
+        </member>
+        <member name="M:Behind5th.Arrays.Sum(System.Int32[])">
+            <summary>Calcola la sommatoria degli elementi presenti in un array di interi.</summary>
+            <param name="values">L'array contenente i valori da sommare. Non può essere <c>null</c>.</param>
+            <returns>La sommatoria dei valori all'interno dell'array.</returns>
+            <exception cref="T:System.ArgumentNullException">Se <paramref name="values"/> è <c>null</c>.</exception>
+            <remarks>Ad esempio, l'array <c>{ 1, 2, 3, 4 }</c> produce il valore <c>10</c>.</remarks>
+        </member>
+        <member name="M:Behind5th.Arrays.Product(System.Int32[])">
+            <summary>Calcola la produttoria degli elementi presenti in un array di interi.</summary>
+            <param name="values">L'array contenente i valori da moltiplicare. Non può essere <c>null</c>.</param>
+            <returns>La produttoria dei valori all'interno dell'array.</returns>
+            <exception cref="T:System.ArgumentNullException">Se <paramref name="values"/> è <c>null</c>.</exception>
+            <remarks>Ad esempio, l'array <c>{ 1, 2, 3, 4 }</c> produce il valore <c>24</c>.</remarks>
+        </member>
+        <member name="M:Behind5th.Arrays.WrapIndex``1(``0[],System.Int32,System.Int32)">
+            <summary>Calcola un indice ciclico (wrap-around) all'interno dei limiti di un array, applicando uno spostamento positivo o negativo.</summary>
+            <typeparam name="T">Il tipo di elementi contenuti nell'array.</typeparam>
+            <param name="array">L'array di riferimento per determinare la lunghezza massima. Non può essere <c>null</c>.</param>
+            <param name="currentIndex">L'indice di partenza da cui calcolare lo spostamento.</param>
+            <param name="variation">Il numero di posizioni di cui spostarsi. Può essere positivo (avanti) o negativo (indietro).</param>
+            <returns>Il nuovo indice normalizzato all'interno dell'intervallo <c>[0, array.Length - 1]</c>.</returns>
+            <exception cref="T:System.ArgumentNullException">Rilanciata se <paramref name="array"/> è <c>null</c>.</exception>
+            <exception cref="T:System.InvalidOperationException">Se l'array è vuoto.</exception>
+            <remarks>
+            Questo metodo implementa un buffer circolare. Ad esempio, con un array di lunghezza 4:
+            <list type="bullet">
+            <item>Un <paramref name="currentIndex"/> di 3 con una <paramref name="variation"/> di 1 restituisce <c>0</c>.</item>
+            <item>Un <paramref name="currentIndex"/> di 0 con una <paramref name="variation"/> di -1 restituisce <c>3</c>.</item>
+            </list>
+            </remarks>
+        </member>
+        <member name="M:Behind5th.Arrays.WrapIndex``1(``0[],System.Int32)">
+            <summary>Incrementa di una posizione l'indice corrente in modo ciclico (wrap-around) all'interno dei limiti di un array.</summary>
+            <typeparam name="T">Il tipo di elementi contenuti nell'array.</typeparam>
+            <param name="array">L'array di riferimento per determinare la lunghezza massima. Non può essere <c>null</c>.</param>
+            <param name="currentIndex">L'indice di partenza da incrementare.</param>
+            <returns>Il nuovo indice incrementato e normalizzato.</returns>
+            <exception cref="T:System.ArgumentNullException">Rilanciata se <paramref name="array"/> è <c>null</c>.</exception>
+            <exception cref="T:System.InvalidOperationException">Se l'array è vuoto.</exception>
+            <remarks>Equivalente a <see cref="M:Behind5th.Arrays.WrapIndex``1(``0[],System.Int32,System.Int32)"/>, ma con <c>variation</c> = <c>1</c>.</remarks>
+        </member>
+        <member name="T:Behind5th.Enumerables">
+            <summary>Fornisce metodi di estensione per sequenze generiche valutate in modo pigro (lazy evaluation).</summary>
+        </member>
+        <member name="M:Behind5th.Enumerables.WrapIndex``1(System.Collections.Generic.IEnumerable{``0},System.Int32,System.Int32)">
+            <summary>Calcola un indice ciclico (wrap-around) all'interno dei limiti di una sequenza enumerabile, applicando uno spostamento positivo o negativo.</summary>
+            <typeparam name="T">Il tipo di elementi contenuti nella sequenza.</typeparam>
+            <param name="source">La sequenza di riferimento. Non può essere <c>null</c>.</param>
+            <param name="currentIndex">L'indice di partenza da cui calcolare lo spostamento.</param>
+            <param name="variation">Il numero di posizioni di cui spostarsi. Può essere positivo (avanti) o negativo (indietro).</param>
+            <returns>Il nuovo indice normalizzato all'interno dei limiti della sequenza.</returns>
+            <exception cref="T:System.ArgumentNullException">Rilanciata se <paramref name="source"/> è <c>null</c>.</exception>
+            <remarks><strong>Attenzione:</strong> Questo metodo invoca internamente <see cref="M:System.Linq.Enumerable.Count``1(System.Collections.Generic.IEnumerable{``0})"/>, 
+            il che comporta un'operazione con complessità temporale O(N) se la sorgente non implementa <see cref="T:System.Collections.Generic.ICollection`1"/>.</remarks>
+        </member>
+        <member name="M:Behind5th.Enumerables.WrapIndex``1(System.Collections.Generic.IEnumerable{``0},System.Int32)">
+            <summary>Incrementa di una posizione l'indice corrente in modo ciclico (wrap-around) all'interno dei limiti di una sequenza enumerabile.</summary>
+            <typeparam name="T">Il tipo di elementi contenuti nella sequenza.</typeparam>
+            <param name="source">La sequenza di riferimento. Non può essere <c>null</c>.</param>
+            <param name="currentIndex">L'indice di partenza da incrementare.</param>
+            <returns>Il nuovo indice incrementato e normalizzato.</returns>
+            <exception cref="T:System.ArgumentNullException">Rilanciata se <paramref name="source"/> è <c>null</c>.</exception>
+            <remarks>Equivalente a <see cref="M:Behind5th.Enumerables.WrapIndex``1(System.Collections.Generic.IEnumerable{``0},System.Int32,System.Int32)"/>, con <c>variation</c> = <c>1</c>.</remarks>
+        </member>
+        <member name="M:Behind5th.Enumerables.Fibonacci">
+            <summary>Genera la successione di Fibonacci all'interno dei limiti di una sequenza enumerabile.</summary>
+            <returns>La successione di Fibonacci come sequenza lazy.</returns>
+        </member>
+        <member name="M:Behind5th.Enumerables.Fibonacci(System.Collections.Generic.IEnumerable{System.Int32})">
+            <summary>Genera la successione di Fibonacci all'interno dei limiti di una sequenza enumerabile.</summary>
+            <param name="source">La sequenza di riferimento. Non può essere <c>null</c>.</param>
+            <returns>La successione di Fibonacci come sequenza lazy.</returns>
+            <exception cref="T:System.ArgumentNullException">Rilanciata se <paramref name="source"/> è <c>null</c>.</exception>
+            <remarks>Extension Method di <see cref="M:Behind5th.Enumerables.Fibonacci"/>.</remarks>
+        </member>
+        <member name="T:Behind5th.Lists">
+            <summary>Fornisce metodi di estensione per collezioni indicizzate e liste generiche.</summary>
+        </member>
+        <member name="M:Behind5th.Lists.WrapIndex``1(System.Collections.Generic.IReadOnlyList{``0},System.Int32,System.Int32)">
+            <summary>Calcola un indice ciclico (wrap-around) all'interno dei limiti di una lista, applicando uno spostamento positivo o negativo.</summary>
+            <typeparam name="T">Il tipo di elementi contenuti nella lista.</typeparam>
+            <param name="list">La lista di riferimento per determinare il conteggio massimo. Non può essere <c>null</c>.</param>
+            <param name="currentIndex">L'indice di partenza da cui calcolare lo spostamento.</param>
+            <param name="variation">Il numero di posizioni di cui spostarsi. Può essere positivo (avanti) o negativo (indietro).</param>
+            <returns>Il nuovo indice normalizzato all'interno dell'intervallo <c>[0, list.Count - 1]</c>.</returns>
+            <exception cref="T:System.ArgumentNullException">Rilanciata se <paramref name="list"/> è <c>null</c>.</exception>
+        </member>
+        <member name="M:Behind5th.Lists.WrapIndex``1(System.Collections.Generic.IReadOnlyList{``0},System.Int32)">
+            <summary>Incrementa di una posizione l'indice corrente in modo ciclico (wrap-around) all'interno dei limiti di una lista.</summary>
+            <typeparam name="T">Il tipo di elementi contenuti nella lista.</typeparam>
+            <param name="list">La lista di riferimento per determinare il conteggio massimo. Non può essere <c>null</c>.</param>
+            <param name="currentIndex">L'indice di partenza da incrementare.</param>
+            <returns>Il nuovo indice incrementato e normalizzato.</returns>
+            <exception cref="T:System.ArgumentNullException">Rilanciata se <paramref name="list"/> è <c>null</c>.</exception>
+            <remarks>Equivalente a <see cref="M:Behind5th.Lists.WrapIndex``1(System.Collections.Generic.IReadOnlyList{``0},System.Int32,System.Int32)"/>, ma con <c>variation</c> = <c>1</c>.</remarks>
+        </member>
+        <member name="T:Behind5th.Maths">
+            <summary>Fornisce metodi matematici utili per il calcolo.</summary>
+        </member>
+        <member name="M:Behind5th.Maths.HasSmallDividers(System.Int32)">
+            <summary>Determina se il valore specificato è divisibile per almeno uno dei numeri compresi tra 2 e 9 inclusi.</summary>
+            <param name="number">Il numero intero da verificare.</param>
+            <returns><c>true</c> se il valore è divisibile per almeno uno dei numeri da 2 a 9; in caso contrario, <c>false</c>.</returns>
+            <remarks>Il controllo viene eseguito sul valore assoluto del numero. I valori -1, 0 e 1 restituiscono sempre <c>false</c>.</remarks>
+            <example><code>bool result = Maths.HasSmallDividers(49); // true</code></example>
+            <example><code>bool result = Maths.HasSmallDividers(121); // false</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.IsPrime(System.Int32)">
+            <summary>Determina se il valore specificato è un numero primo.</summary>
+            <param name="number">Il numero intero da verificare.</param>
+            <returns><c>true</c> se il numero è primo; in caso contrario, <c>false</c>.</returns>
+            <remarks><i>Un numero primo è un intero maggiore di 1 divisibile esclusivamente per 1 e per sé stesso.</i></remarks>
+            <example><code>bool result = Maths.IsPrime(7); // true</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.IsPrime(System.Int64)">
+            <summary>Determina se il valore specificato è un numero primo.</summary>
+            <param name="number">Il numero intero da verificare.</param>
+            <returns><c>true</c> se il numero è primo; in caso contrario, <c>false</c>.</returns>
+            <remarks><i>Un numero primo è un intero maggiore di 1 divisibile esclusivamente per 1 e per sé stesso.</i>
+            Equivalente a <see cref="M:Behind5th.Maths.IsPrime(System.Int32)"/>, con range di valori accettabili più ampio.</remarks>
+            <example><code>bool result = Maths.IsPrime(7); // true</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.Pow(System.Int32,System.Int32)">
+            <summary>Calcola la potenza di un numero intero utilizzando un esponente intero non negativo.</summary>
+            <param name="baseNumber">La base della potenza.</param>
+            <param name="exp">L'esponente della potenza.</param>
+            <returns>Il risultato di <paramref name="baseNumber"/> elevato a <paramref name="exp"/>.</returns>
+            <exception cref="T:System.ArgumentOutOfRangeException">Generata quando <paramref name="exp"/> è negativo.</exception>
+            <exception cref="T:System.OverflowException">
+            Generata quando una delle operazioni intermedie o il risultato finale eccedono i limiti del tipo <see cref="T:System.Int32"/>.</exception>
+            <remarks>L'operazione utilizza l'algoritmo di esponenziazione binaria (<i>Exponentiation by Squaring</i>) per ridurre il numero di moltiplicazioni.</remarks>
+            <example><code>int result = Maths.Pow(3, 4); // 81</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.Pow10(System.Int32)">
+            <summary>Restituisce una potenza di 10 rappresentabile come valore <see cref="T:System.Int32"/>.</summary>
+            <param name="exp">L'esponente della potenza.</param>
+            <returns>Il valore di <c>10</c> elevato a <paramref name="exp"/>.</returns>
+            <exception cref="T:System.ArgumentOutOfRangeException">Generata quando <paramref name="exp"/> non è compreso tra 0 e 9.</exception>
+            <remarks>I valori sono precalcolati per garantire prestazioni costantie per evitare overflow.</remarks>
+            <example><code>int result = Maths.Pow10(3); // 1000</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.Abs(System.Int32)">
+            <summary>Restituisce il valore assoluto di un numero <see cref="T:System.Int32"/>.</summary>
+            <param name="number">Il numero di cui ottenere il valore assoluto.</param>
+            <returns>Il valore assoluto di <paramref name="number"/>.</returns>
+            <example><code>int result = Maths.Abs(-5); // 5</code></example>
+            <exception cref="T:System.OverflowException">Generata quando il valore specificato è <see cref="F:System.Int32.MinValue"/>,
+            poiché il corrispondente valore positivo non è rappresentabile tramite il tipo <see cref="T:System.Int32"/>.</exception>
+        </member>
+        <member name="M:Behind5th.Maths.Abs(System.Int64)">
+            <summary>Restituisce il valore assoluto di un numero <see cref="T:System.Int64"/>.</summary>
+            <param name="number">Il numero di cui ottenere il valore assoluto.</param>
+            <returns>Il valore assoluto di <paramref name="number"/>.</returns>
+            <exception cref="T:System.OverflowException">Generata quando il valore specificato è <see cref="F:System.Int64.MinValue"/>,
+            poiché il corrispondente valore positivo non è rappresentabile tramite il tipo <see cref="T:System.Int64"/>.</exception>
+            <remarks>Equivalente a <see cref="M:Behind5th.Maths.Abs(System.Int32)"/>, con maggiore precisione.</remarks>
+            <example><code>long result = Maths.Abs(-5); // 5</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.Abs(System.Single)">
+            <summary>Restituisce il valore assoluto di un numero <see cref="T:System.Single"/>.</summary>
+            <param name="number">Il numero di cui ottenere il valore assoluto.</param>
+            <returns>Il valore assoluto di <paramref name="number"/>.</returns>
+            <remarks>Equivalente a <see cref="M:Behind5th.Maths.Abs(System.Int32)"/>, con valori decimali.</remarks>
+            <example><code>float result = Maths.Abs(-3.5); // 3.5</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.Abs(System.Double)">
+            <summary>Restituisce il valore assoluto di un numero <see cref="T:System.Double"/>.</summary>
+            <param name="number">Il numero di cui ottenere il valore assoluto.</param>
+            <returns>Il valore assoluto di <paramref name="number"/>.</returns>
+            <remarks>Equivalente a <see cref="M:Behind5th.Maths.Abs(System.Single)"/>, con maggiore precisione.</remarks>
+            <example><code>double result = Maths.Abs(-3.5); // 3.5</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.Sum(System.String)">
+            <summary>Calcola la sommatoria dei caratteri numericicontenuti in una stringa.</summary>
+            <param name="code">La stringa contenente le cifre da sommare. Non può essere <c>null</c>.</param>
+            <returns>La sommatoria delle cifre contenute nella stringa.</returns>
+            <exception cref="T:System.FormatException">Generata quando la stringa contiene caratteri non numerici.</exception>
+            <remarks>Equivalente a <see cref="M:Behind5th.Arrays.Sum(System.Int32[])"/> con conversione da stringa ad array di interi tramite 
+            <see cref="M:Behind5th.Arrays.StringToDigits(System.String)"/>.</remarks>
+            <example><code>int result = Maths.Sum("1234"); // 10</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.Product(System.String)">
+            <summary>Calcola la produttoria dei caratteri numerici contenuti in una stringa.</summary>
+            <param name="code">La stringa contenente le cifre da moltiplicare. Non può essere <c>null</c>.</param>
+            <returns>La produttoria delle cifre contenute nella stringa.</returns>
+            <exception cref="T:System.FormatException">Generata quando la stringa contiene caratteri non numerici.</exception>
+            <remarks>Equivalente a <see cref="M:Behind5th.Arrays.Product(System.Int32[])"/> con conversione da stringa ad array di interi 
+            tramite <see cref="M:Behind5th.Arrays.StringToDigits(System.String)"/>.</remarks>
+            <example><code>int result = Maths.Product("1234"); // 24</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.Discriminant(System.Double,System.Double,System.Double)">
+            <summary>Calcola il discriminante (Δ) per le equazioni di secondo grado.</summary>
+            <param name="a">Coefficiente di x²</param>
+            <param name="b">Coefficiente di x¹</param>
+            <param name="c">Coefficiente di x⁰</param>
+            <returns>Il valore del discriminante (Δ).</returns>
+            <remarks><strong>Formula:</strong> 
+            <i>Δ = b² - 4ac</i></remarks>
+            <example><code>double result = Maths.Discriminant(2, -3, -2); // 25</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.SecondDegreeEq(System.Double,System.Double,System.Double,System.Double@,System.Double@)">
+            <summary>Risolve un'equazione di secondo grado.</summary>
+            <param name="a">Coefficiente di x²</param>
+            <param name="b">Coefficiente di x¹</param>
+            <param name="c">Coefficiente di x⁰</param>
+            <param name="solve1">Output della soluzione x₁</param>
+            <param name="solve2">Output della soluzione x₂</param>
+            <returns>Il numero di soluzione possibili. 
+            Assegna a <paramref name="solve1"/> la soluzione di x₁ ed a <paramref name="solve2"/> la soluzione di x₂.</returns>
+            <example><code>int result = Maths.SecondDegreeEq(2, -3, -2, out s1, out s2); // 2; s1 = -0.5; s2 = 2</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.Lerp(System.Double,System.Double,System.Double)">
+            <summary>Interpola linearmente tra due valori.</summary>
+            <param name="start">Valore corrispondente a un fattore di interpolazione pari a 0.</param>
+            <param name="end">Valore corrispondente a un fattore di interpolazione pari a 1.</param>
+            <param name="interpolation">Fattore di interpolazione.
+            Valori compresi tra 0 e 1 producono risultati interni all'intervallo,
+            mentre valori esterni consentono l'estrapolazione.</param>
+            <returns>Il valore interpolato.</returns>
+            <remarks>Equivalente a <see cref="M:Behind5th.Maths.Lerp(System.Single,System.Single,System.Single)"/>, con maggiore precisione.</remarks>
+            <example><code>double result = Maths.Lerp(0, 100, 0.5); // 50</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.Lerp(System.Single,System.Single,System.Single)">
+            <summary>Interpola linearmente tra due valori.</summary>
+            <param name="start">Valore corrispondente a un fattore di interpolazione pari a 0.</param>
+            <param name="end">Valore corrispondente a un fattore di interpolazione pari a 1.</param>
+            <param name="interpolation">Fattore di interpolazione.
+            Valori compresi tra 0 e 1 producono risultati interni all'intervallo,
+            mentre valori esterni consentono l'estrapolazione.</param>
+            <returns>Il valore interpolato.</returns>
+            <example><code>float result = Maths.Lerp(0, 100, 0.5); // 50</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.InverseLerp(System.Double,System.Double,System.Double)">
+            <summary>Calcola la percentuale di interpolazione lineare tra due valori.</summary>
+            <param name="start">Valore corrispondente a un fattore di interpolazione pari a 0.</param>
+            <param name="end">Valore corrispondente a un fattore di interpolazione pari a 1.</param>
+            <param name="value">Valore interpolato.</param>
+            <returns>Il fattore di interpolazione.</returns>
+            <remarks>Equivalente a <see cref="M:Behind5th.Maths.InverseLerp(System.Single,System.Single,System.Single)"/>, con maggiore precisione.</remarks>
+            <example><code>double result = Maths.InverseLerp(10, 20, 15); // 0.5</code></example>
+            <exception cref="T:System.ArgumentException">Lanciata se <paramref name="start"/> e <paramref name="end"/> sono uguali.</exception>
+        </member>
+        <member name="M:Behind5th.Maths.InverseLerp(System.Single,System.Single,System.Single)">
+            <summary>Calcola la percentuale di interpolazione lineare tra due valori.</summary>
+            <param name="start">Valore corrispondente a un fattore di interpolazione pari a 0.</param>
+            <param name="end">Valore corrispondente a un fattore di interpolazione pari a 1.</param>
+            <param name="value">Valore interpolato.</param>
+            <returns>Il fattore di interpolazione.</returns>
+            <example><code>float result = Maths.InverseLerp(10, 20, 15); // 0.5</code></example>
+            <exception cref="T:System.ArgumentException">Lanciata se <paramref name="start"/> e <paramref name="end"/> sono uguali.</exception>
+        </member>
+        <member name="M:Behind5th.Maths.Remap(System.Double,System.Double,System.Double,System.Double,System.Double)">
+            <summary>Normalizza un valore da un intervallo ad un altro.</summary>
+            <param name="value">Valore da normalizzare.</param>
+            <param name="fromMin">Valore minimo dell'intervallo di partenza.</param>
+            <param name="fromMax">Valore massimo dell'intervallo di partenza.</param>
+            <param name="toMin">Valore minimo dell'intervallo d'arrivo.</param>
+            <param name="toMax">Valore massimo dell'intervallo d'arrivo.</param>
+            <returns>Il valore normalizzato.</returns>
+            <remarks>Converte un valore da un intervallo a un altro preservando la posizione relativa.<para/>
+            Equivalente a <see cref="M:Behind5th.Maths.Remap(System.Single,System.Single,System.Single,System.Single,System.Single)"/>, con maggiore precisione.</remarks>
+            <example><code>double result = Maths.Remap(50, 0, 100, 0, 1); // 0.5</code></example>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            Lanciata se <paramref name="value"/> è fuori dal range [<paramref name="fromMin"/>; <paramref name="fromMax"/>]</exception>
+            <exception cref="T:System.ArgumentException">Lanciata se <paramref name="fromMin"/> e <paramref name="fromMax"/> sono uguali.</exception>
+        </member>
+        <member name="M:Behind5th.Maths.Remap(System.Single,System.Single,System.Single,System.Single,System.Single)">
+            <summary>Normalizza un valore da un intervallo ad un altro.</summary>
+            <param name="value">Valore da normalizzare.</param>
+            <param name="fromMin">Valore minimo dell'intervallo di partenza.</param>
+            <param name="fromMax">Valore massimo dell'intervallo di partenza.</param>
+            <param name="toMin">Valore minimo dell'intervallo d'arrivo.</param>
+            <param name="toMax">Valore massimo dell'intervallo d'arrivo.</param>
+            <returns>Il valore normalizzato.</returns>
+            <remarks>Converte un valore da un intervallo a un altro preservando la posizione relativa.</remarks>
+            <example><code>float result = Maths.Remap(25, 0, 100, 0, 200); // 50</code></example>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            Lanciata se <paramref name="value"/> è fuori dal range [<paramref name="fromMin"/>; <paramref name="fromMax"/>]</exception>
+            <exception cref="T:System.ArgumentException">Lanciata se <paramref name="fromMin"/> e <paramref name="fromMax"/> sono uguali.</exception>
+        </member>
+        <member name="M:Behind5th.Maths.Clamp(System.Int32,System.Int32,System.Int32)">
+            <summary>Limita un valore all'interno di un intervallo.</summary>
+            <param name="value">Valore da limitare.</param>
+            <param name="min">Estremo inferiore dell'intervallo.</param>
+            <param name="max">Estremo superiore dell'intervallo.</param>
+            <returns>Il valore compreso nell'intervallo (estremi inclusi).</returns>
+            <example><code>int result = Maths.Clamp(150, 0, 100); // 100</code></example>
+            <exception cref="T:System.ArgumentException">Lanciata se <paramref name="min"/> è maggiore di <paramref name="max"/></exception>
+        </member>
+        <member name="M:Behind5th.Maths.Clamp(System.Single,System.Single,System.Single)">
+            <summary>Limita un valore all'interno di un intervallo.</summary>
+            <param name="value">Valore da limitare.</param>
+            <param name="min">Estremo inferiore dell'intervallo.</param>
+            <param name="max">Estremo superiore dell'intervallo.</param>
+            <returns>Il valore compreso nell'intervallo (estremi inclusi).</returns>
+            <remarks>Equivalente a <see cref="M:Behind5th.Maths.Clamp(System.Int32,System.Int32,System.Int32)"/>, con valori <see cref="T:System.Single"/>.</remarks>
+            <example><code>float result = Maths.Clamp(3.5, 0, 2.5); // 2.5</code></example>
+            <exception cref="T:System.ArgumentException">Lanciata se <paramref name="min"/> è maggiore di <paramref name="max"/></exception>
+        </member>
+        <member name="M:Behind5th.Maths.Clamp(System.Double,System.Double,System.Double)">
+            <summary>Limita un valore all'interno di un intervallo.</summary>
+            <param name="value">Valore da limitare.</param>
+            <param name="min">Estremo inferiore dell'intervallo.</param>
+            <param name="max">Estremo superiore dell'intervallo.</param>
+            <returns>Il valore compreso nell'intervallo (estremi inclusi).</returns>
+            <remarks>Equivalente a <see cref="M:Behind5th.Maths.Clamp(System.Single,System.Single,System.Single)"/>, con maggiore precisione.</remarks>
+            <example><code>double result = Maths.Clamp(1.5, 2.5, 5); // 2.5</code></example>
+            <exception cref="T:System.ArgumentException">Lanciata se <paramref name="min"/> è maggiore di <paramref name="max"/></exception>
+        </member>
+        <member name="M:Behind5th.Maths.ClampMin(System.Int32,System.Int32)">
+            <summary>Limita un valore all'interno di un semi intervallo.</summary>
+            <param name="value">Valore da limitare.</param>
+            <param name="min">Estremo inferiore dell'intervallo.</param>
+            <returns>Il valore compreso nel semi intervallo (minimo incluso).</returns>
+            <remarks>Equivalente a <see cref="M:Behind5th.Maths.Clamp(System.Int32,System.Int32,System.Int32)"/>, senza limite superiore.</remarks>
+            <example><code>int result = Maths.ClampMin(5, 10); // 10</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.ClampMax(System.Int32,System.Int32)">
+            <summary>Limita un valore all'interno di un semi intervallo.</summary>
+            <param name="value">Valore da limitare.</param>
+            <param name="max">Estremo superiore dell'intervallo.</param>
+            <returns>Il valore compreso nel semi intervallo (massimo incluso).</returns>
+            <remarks>Equivalente a <see cref="M:Behind5th.Maths.Clamp(System.Int32,System.Int32,System.Int32)"/>, senza limite inferiore.</remarks>
+            <example><code>int result = Maths.ClampMax(15, 10); // 10</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.Distance(System.Int32,System.Int32)">
+            <summary>Calcola la distanza assoluta tra due numeri.</summary>
+            <param name="start">Valore di partenza.</param>
+            <param name="end">Valore d'arrivo.</param>
+            <returns>La differenza assoluta tra i valori.</returns>
+            <example><code>int result = Maths.Distance(-3, 2); // 5</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.Distance(System.Single,System.Single)">
+            <summary>Calcola la distanza assoluta tra due numeri.</summary>
+            <param name="start">Valore di partenza.</param>
+            <param name="end">Valore d'arrivo.</param>
+            <returns>La differenza assoluta tra i valori.</returns>
+            <remarks>Equivalente a <see cref="M:Behind5th.Maths.Distance(System.Int32,System.Int32)"/>, con valori <see cref="T:System.Single"/>.</remarks>
+            <example><code>float result = Maths.Distance(-3.5, 1.5); // 5</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.Distance(System.Double,System.Double)">
+            <summary>Calcola la distanza assoluta tra due numeri.</summary>
+            <param name="start">Valore di partenza.</param>
+            <param name="end">Valore d'arrivo.</param>
+            <returns>La differenza assoluta tra i valori.</returns>
+            <remarks>Equivalente a <see cref="M:Behind5th.Maths.Distance(System.Single,System.Single)"/>, con maggiore precisione.</remarks>
+            <example><code>double result = Maths.Distance(3.5, -1.5); // 5</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.Sign(System.Int32)">
+            <summary>Controlla il segno del numero.</summary>
+            <param name="value">Valore di partenza.</param>
+            <returns><c>-1</c> se negativo; <c>0</c> se nullo; <c>1</c> se positivo.</returns>
+            <example><code>int result = Maths.Sign(-5); // -1</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.Sign(System.Single)">
+            <summary>Controlla il segno del numero.</summary>
+            <param name="value">Valore di partenza.</param>
+            <returns><c>-1</c> se negativo; <c>0</c> se nullo; <c>1</c> se positivo.</returns>
+            <remarks>Equivalente a <see cref="M:Behind5th.Maths.Sign(System.Int32)"/>, con valori <see cref="T:System.Single"/>.</remarks>
+            <example><code>int result = Maths.Sign(-2.5); // -1</code></example>
+            <exception cref="T:System.ArgumentException">Lanciata se <paramref name="value"/> è <see cref="F:System.Single.NaN"/>.</exception>
+        </member>
+        <member name="M:Behind5th.Maths.Sign(System.Double)">
+            <summary>Controlla il segno del numero.</summary>
+            <param name="value">Valore di partenza.</param>
+            <returns><c>-1</c> se negativo; <c>0</c> se nullo; <c>1</c> se positivo.</returns>
+            <remarks>Equivalente a <see cref="M:Behind5th.Maths.Sign(System.Single)"/>, con maggiore precisione.</remarks>
+            <exception cref="T:System.ArgumentException">Lanciata se <paramref name="value"/> è <see cref="F:System.Double.NaN"/>.</exception>
+            <example><code>int result = Maths.Sign(-2.5); // -1</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.IsMultipleOf(System.Int32,System.Int32)">
+            <summary>Verifica se un numero è multiplo di un altro.</summary>
+            <param name="number">Valore da controllare.</param>
+            <param name="divisor">Eventuale sottomultiplo.</param>
+            <returns><c>true</c> se è un multiplo; in caso contrario, <c>false</c>.</returns>
+            <example><code>bool result = Maths.IsMultipleOf(20, 5); // true</code></example>
+            <exception cref="T:System.DivideByZeroException">Lanciata se <paramref name="divisor"/> è <c>0</c>.</exception>
+        </member>
+        <member name="M:Behind5th.Maths.NextMultiple(System.Int32,System.Int32)">
+            <summary>Arrotonda un numero al multiplo successivo.</summary>
+            <param name="number">Valore da arrotondare.</param>
+            <param name="divisor">Valore di cui cercare il multiplo.</param>
+            <returns>Il valore del multiplo successivo.</returns>
+            <example><code>int result = Maths.NextMultiple(23, 5); // 25</code></example>
+            <exception cref="T:System.DivideByZeroException">Lanciata se <paramref name="divisor"/> è <c>0</c>.</exception>
+        </member>
+        <member name="M:Behind5th.Maths.PreviousMultiple(System.Int32,System.Int32)">
+            <summary>Arrotonda un numero al multiplo precedente.</summary>
+            <param name="number">Valore da arrotondare.</param>
+            <param name="divisor">Valore di cui cercare il multiplo.</param>
+            <returns>Il valore del multiplo precedente.</returns>
+            <example><code>int result = Maths.PreviousMultiple(23, 5); // 20</code></example>
+            <exception cref="T:System.DivideByZeroException">Lanciata se <paramref name="divisor"/> è <c>0</c>.</exception>
+        </member>
+        <member name="M:Behind5th.Maths.RoundToNearest(System.Int32,System.Int32)">
+            <summary>Arrotonda un numero al multiplo più vicino.</summary>
+            <param name="value">Valore da arrotondare.</param>
+            <param name="step">Valore di cui cercare il multiplo.</param>
+            <returns>Il valore del multiplo più vicino.</returns>
+            <example><code>int result = Maths.RoundToNearest(26, 10); // 30</code></example>
+            <exception cref="T:System.ArgumentOutOfRangeException">Lanciata se <paramref name="step"/> è <c>0</c>.</exception>
+        </member>
+        <member name="M:Behind5th.Maths.FloorToMultiple(System.Int32,System.Int32)">
+            <summary>Arrotonda un numero per difetto.</summary>
+            <param name="value">Valore da arrotondare.</param>
+            <param name="step">Valore di cui cercare il multiplo.</param>
+            <returns>Il valore arrotondato al multiplo precedente.</returns>
+            <remarks>Equivalente a <see cref="M:Behind5th.Maths.PreviousMultiple(System.Int32,System.Int32)"/></remarks>
+            <example><code>int result = Maths.FloorToMultiple(28, 10); // 20</code></example>
+            <exception cref="T:System.DivideByZeroException">Lanciata se <paramref name="step"/> è <c>0</c>.</exception>
+        </member>
+        <member name="M:Behind5th.Maths.CeilToMultiple(System.Int32,System.Int32)">
+            <summary>Arrotonda un numero per eccesso.</summary>
+            <param name="value">Valore da arrotondare.</param>
+            <param name="step">Valore di cui cercare il multiplo.</param>
+            <returns>Il valore arrotondato al multiplo successivo.</returns>
+            <remarks>Equivalente a <see cref="M:Behind5th.Maths.NextMultiple(System.Int32,System.Int32)"/></remarks>
+            <example><code>int result = Maths.CeilToMultiple(21, 10); // 30</code></example>
+            <exception cref="T:System.DivideByZeroException">Lanciata se <paramref name="step"/> è <c>0</c>.</exception>
+        </member>
+        <member name="M:Behind5th.Maths.Factorial(System.Int32)">
+            <summary>Calcola il fattoriale di un numero.</summary>
+            <param name="number">Valore di cui calcolare il fattoriale.</param>
+            <returns>Il valore del fattoriale.</returns>
+            <remarks>Per il tipo <see cref="T:System.Int32"/> sono supportati valori da <c>0</c> a <c>12</c>.
+            Valori superiori generano <see cref="T:System.OverflowException"/>.</remarks>
+            <example><code>int result = Maths.Factorial(4); // 24</code></example>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            Lanciata se <paramref name="number"/> è minore di <c>0</c>.</exception>
+            <exception cref="T:System.OverflowException">Lanciata se <paramref name="number"/> è maggiore di <c>12</c>.</exception>
+        </member>
+        <member name="M:Behind5th.Maths.Factorial(System.Int64)">
+            <summary>Calcola il fattoriale di un numero.</summary>
+            <param name="number">Valore di cui calcolare il fattoriale.</param>
+            <returns>Il valore del fattoriale.</returns>
+            <remarks>Per il tipo <see cref="T:System.Int64"/> sono supportati valori da <c>0</c> a <c>20</c>.
+            Valori superiori generano <see cref="T:System.OverflowException"/>.<para/>
+            Equivalente a <see cref="M:Behind5th.Maths.Factorial(System.Int32)"/>, con range dei valori più ampio.</remarks>
+            <example><code>long result = Maths.Factorial(4); // 24</code></example>
+            <exception cref="T:System.ArgumentOutOfRangeException"> Lanciata se <paramref name="number"/> è minore di <c>0</c>.</exception>
+            <exception cref="T:System.OverflowException">Lanciata se <paramref name="number"/> è maggiore di <c>20</c>.</exception>
+        </member>
+        <member name="M:Behind5th.Maths.GCD(System.Int32,System.Int32)">
+            <summary>Calcola il massimo comun divisore (<i>MCD</i>) di due numeri interi.</summary>
+            <param name="first">Primo multiplo del divisore comune.</param>
+            <param name="second">Secondo multiplo del divisore comune.</param>
+            <returns>Il valore del massimo comun divisore (<i>MCD</i>).</returns>
+            <remarks>Utilizza l'algoritmo di Euclide.</remarks>
+            <example><code>int result = Maths.GCD(18, 24); // 6</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.LCM(System.Int32,System.Int32)">
+            <summary>Calcola il minimo comune multiplo (<i>mcm</i>) di due numeri interi.</summary>
+            <param name="first">Primo sottomultiplo del multiplo comune.</param>
+            <param name="second">Secondo sottomultiplo del multiplo comune.</param>
+            <returns>Il valore del minimo comune multiplo (<i>mcm</i>).</returns>
+            <example><code>int result = Maths.LCM(6, 8); // 24</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.Percentage(System.Double,System.Double)">
+            <summary>Calcola quale percentuale rappresenta un numero rispetto ad una grandezza.</summary>
+            <param name="total">Grandezza del range su cui calcolare.</param>
+            <param name="value">Valore occupato rispetto al totale.</param>
+            <returns>Il valore della percentuale.</returns>
+            <example><code>double result = Maths.Percentage(200, 50); // 25</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.PercentageOf(System.Double,System.Double)">
+            <summary>Calcola la percentuale rispetto ad una grandezza.</summary>
+            <param name="value">Grandezza del range su cui calcolare.</param>
+            <param name="percentage">La percentuale rispetto al totale.</param>
+            <returns>Il valore corrispondente alla percentuale.</returns>
+            <example><code>double result = Maths.PercentageOf(200, 25); // 50</code></example>
+        </member>
+        <member name="M:Behind5th.Maths.PercentageDifference(System.Double,System.Double)">
+            <summary>Calcola la variazione percentuale tra due numeri.</summary>
+            <param name="first">Il valore di partenza.</param>
+            <param name="second">Il valore d'arrivo.</param>
+            <returns>Il valore della variazione percentuale.</returns>
+            <remarks>Il risultato è espresso rispetto al valore iniziale.<para/>
+            <strong>Formula:</strong> 
+            <i>((second - first) / |first|) * 100</i></remarks>
+            <example><code>double result = Maths.PercentageDifference(50, 55); // 10</code></example>
+            <exception cref="T:System.DivideByZeroException">Lanciata se <paramref name="first"/> è <c>0</c>.</exception>
+        </member>
+        <member name="F:Behind5th.Maths.PowersOf10">
+            <summary>Tabella delle potenze di 10 rappresentabili tramite <see cref="T:System.Int32"/>.</summary>
+        </member>
+    </members>
+</doc>

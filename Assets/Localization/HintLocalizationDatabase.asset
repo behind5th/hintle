@@ -1,0 +1,315 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f52b6f75ff6800b41a867eae2d86f484, type: 3}
+  m_Name: HintLocalizationDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizationDatabase
+  entries:
+  - Key: hint.total_sum
+    Translations:
+    - LanguageCode: en
+      Text: The sum of the code's digits is {0}.
+    - LanguageCode: it
+      Text: "La somma delle cifre del codice \xE8 {0}."
+  - Key: hint.total_product
+    Translations:
+    - LanguageCode: en
+      Text: The product of the code's digits is {0}.
+    - LanguageCode: it
+      Text: "Il prodotto delle cifre del codice \xE8 {0}."
+  - Key: hint.even_code
+    Translations:
+    - LanguageCode: en
+      Text: The code is even.
+    - LanguageCode: it
+      Text: "Il codice \xE8 pari."
+  - Key: hint.odd_code
+    Translations:
+    - LanguageCode: en
+      Text: The code is odd.
+    - LanguageCode: it
+      Text: "Il codice \xE8 dispari."
+  - Key: hint.even_digits_quantity
+    Translations:
+    - LanguageCode: en
+      Text: The code contains {0} even digits.
+    - LanguageCode: it
+      Text: Il codice contiene {0} cifre pari.
+  - Key: hint.odd_digits_quantity
+    Translations:
+    - LanguageCode: en
+      Text: The code contains {0} odd digits.
+    - LanguageCode: it
+      Text: Il codice contiene {0} cifre dispari.
+  - Key: hint.max_min_digits
+    Translations:
+    - LanguageCode: en
+      Text: The largest digit is {0}, while the smallest is {1}.
+    - LanguageCode: it
+      Text: "La cifra pi\xF9 grande \xE8 {0}, mentre quella pi\xF9 piccola \xE8 {1}."
+  - Key: hint.prime_number
+    Translations:
+    - LanguageCode: en
+      Text: The code is prime.
+    - LanguageCode: it
+      Text: "Il codice \xE8 un numero primo."
+  - Key: hint.no_small_divisors
+    Translations:
+    - LanguageCode: en
+      Text: The code is not prime and is not divisible by any integer from 2 to 9.
+    - LanguageCode: it
+      Text: "Il codice non \xE8 primo e non \xE8 divisibile per alcun numero da 2 a 9."
+  - Key: hint.multiple
+    Translations:
+    - LanguageCode: en
+      Text: The code is a multiple of {0}.
+    - LanguageCode: it
+      Text: "Il codice \xE8 multiplo di {0}."
+  - Key: hint.prime_number_quantity
+    Translations:
+    - LanguageCode: en
+      Text: The code contains {0} prime digits.
+    - LanguageCode: it
+      Text: Nel codice sono presenti {0} cifre prime.
+  - Key: hint.prime_number_position
+    Translations:
+    - LanguageCode: en
+      Text: The digit at position {0} is prime.
+    - LanguageCode: it
+      Text: "La cifra in posizione {0} \xE8 un numero primo."
+  - Key: hint.partial_sum
+    Translations:
+    - LanguageCode: en
+      Text: The sum of the digits at positions {1} and {2} is {0}.
+    - LanguageCode: it
+      Text: "La somma delle cifre nelle posizioni {1} e {2} \xE8 {0}."
+  - Key: hint.partial_triple_sum
+    Translations:
+    - LanguageCode: en
+      Text: The sum of the digits at positions {1}, {2} and {3} is {0}.
+    - LanguageCode: it
+      Text: "La somma delle cifre nelle posizioni {1}, {2} e {3} \xE8 {0}."
+  - Key: hint.partial_product
+    Translations:
+    - LanguageCode: en
+      Text: The product of the digits at positions {1} and {2} is {0}.
+    - LanguageCode: it
+      Text: "Il prodotto delle cifre nelle posizioni {1} e {2} \xE8 {0}."
+  - Key: hint.partial_triple_product
+    Translations:
+    - LanguageCode: en
+      Text: The product of the digits at positions {1}, {2} and {3} is {0}.
+    - LanguageCode: it
+      Text: "Il prodotto delle cifre nelle posizioni {1}, {2} e {3} \xE8 {0}."
+  - Key: hint.absolute_difference
+    Translations:
+    - LanguageCode: en
+      Text: The absolute difference between the digits at positions {1} and {2} is {0}.
+    - LanguageCode: it
+      Text: "La differenza assoluta tra le cifre nelle posizioni {1} e {2} \xE8 {0}."
+  - Key: hint.equal_partial_absolute_differences
+    Translations:
+    - LanguageCode: en
+      Text: The absolute difference between the digits at positions {0} and {1} equals the one between positions {2} and {3}.
+    - LanguageCode: it
+      Text: "La differenza assoluta tra le cifre nelle posizioni {0} e {1} \xE8 uguale a quella tra le posizioni {2} e {3}."
+  - Key: hint.internal_square
+    Translations:
+    - LanguageCode: en
+      Text: The digit at position {1} is the square of the digit at position {0}.
+    - LanguageCode: it
+      Text: "La cifra in posizione {1} \xE8 il quadrato della cifra in posizione {0}."
+  - Key: hint.internal_triple_part
+    Translations:
+    - LanguageCode: en
+      Text: The digit at position {1} is three times the digit at position {0}.
+    - LanguageCode: it
+      Text: "La cifra in posizione {1} \xE8 il triplo della cifra in posizione {0}."
+  - Key: hint.internal_triple
+    Translations:
+    - LanguageCode: en
+      Text: The digit at position {0} is three times the digit at position {1}.
+    - LanguageCode: it
+      Text: "La cifra in posizione {0} \xE8 il triplo della cifra in posizione {1}."
+  - Key: hint.internal_double_part
+    Translations:
+    - LanguageCode: en
+      Text: The digit at position {1} is twice the digit at position {0}.
+    - LanguageCode: it
+      Text: "La cifra in posizione {1} \xE8 il doppio della cifra in posizione {0}."
+  - Key: hint.internal_double
+    Translations:
+    - LanguageCode: en
+      Text: The digit at position {0} is twice the digit at position {1}.
+    - LanguageCode: it
+      Text: "La cifra in posizione {0} \xE8 il doppio della cifra in posizione {1}."
+  - Key: hint.internal_quadruple_part
+    Translations:
+    - LanguageCode: en
+      Text: The digit at position {1} is four times the digit at position {0}.
+    - LanguageCode: it
+      Text: "La cifra in posizione {1} \xE8 il quadruplo della cifra in posizione {0}."
+  - Key: hint.internal_quadruple
+    Translations:
+    - LanguageCode: en
+      Text: The digit at position {0} is four times the digit at position {1}.
+    - LanguageCode: it
+      Text: "La cifra in posizione {0} \xE8 il quadruplo della cifra in posizione {1}."
+  - Key: hint.internal_comparison_multiplier
+    Translations:
+    - LanguageCode: en
+      Text: The digit at position {1} is {2} times the digit at position {0}.
+    - LanguageCode: it
+      Text: "La cifra in posizione {1} \xE8 {2} volte quella in posizione {0}."
+  - Key: hint.no_internal_multiples
+    Translations:
+    - LanguageCode: en
+      Text: Among the non-zero digits, none is a multiple of another.
+    - LanguageCode: it
+      Text: "Tra le cifre diverse da zero, nessuna \xE8 multipla di un'altra."
+  - Key: hint.order_ascending
+    Translations:
+    - LanguageCode: en
+      Text: The code's digits are in strictly ascending order.
+    - LanguageCode: it
+      Text: Le cifre del codice sono in ordine strettamente crescente.
+  - Key: hint.order_descending
+    Translations:
+    - LanguageCode: en
+      Text: The code's digits are in strictly descending order.
+    - LanguageCode: it
+      Text: Le cifre del codice sono in ordine strettamente decrescente.
+  - Key: hint.first_three_ascending
+    Translations:
+    - LanguageCode: en
+      Text: The first three digits are in ascending order.
+    - LanguageCode: it
+      Text: Le prime tre cifre sono in ordine crescente.
+  - Key: hint.first_three_descending
+    Translations:
+    - LanguageCode: en
+      Text: The first three digits are in descending order.
+    - LanguageCode: it
+      Text: Le prime tre cifre sono in ordine decrescente.
+  - Key: hint.last_three_ascending
+    Translations:
+    - LanguageCode: en
+      Text: The last three digits are in ascending order.
+    - LanguageCode: it
+      Text: Le ultime tre cifre sono in ordine crescente.
+  - Key: hint.last_three_descending
+    Translations:
+    - LanguageCode: en
+      Text: The last three digits are in descending order.
+    - LanguageCode: it
+      Text: Le ultime tre cifre sono in ordine decrescente.
+  - Key: hint.odd_positions_ascending
+    Translations:
+    - LanguageCode: en
+      Text: The digits in odd-numbered positions are in ascending order.
+    - LanguageCode: it
+      Text: Le cifre nelle posizioni dispari sono in ordine crescente.
+  - Key: hint.odd_positions_descending
+    Translations:
+    - LanguageCode: en
+      Text: The digits in odd-numbered positions are in descending order.
+    - LanguageCode: it
+      Text: Le cifre nelle posizioni dispari sono in ordine decrescente.
+  - Key: hint.even_positions_ascending
+    Translations:
+    - LanguageCode: en
+      Text: The digits in even-numbered positions are in ascending order.
+    - LanguageCode: it
+      Text: Le cifre nelle posizioni pari sono in ordine crescente.
+  - Key: hint.even_positions_descending
+    Translations:
+    - LanguageCode: en
+      Text: The digits in even-numbered positions are in descending order.
+    - LanguageCode: it
+      Text: Le cifre nelle posizioni pari sono in ordine decrescente.
+  - Key: hint.declared_digit
+    Translations:
+    - LanguageCode: en
+      Text: The digit at position {0} is {1}.
+    - LanguageCode: it
+      Text: "La cifra in posizione {0} \xE8 {1}."
+  - Key: hint.declared_digit_odd_position
+    Translations:
+    - LanguageCode: en
+      Text: The digit {0} is in an odd-numbered position.
+    - LanguageCode: it
+      Text: La cifra {0} si trova in una posizione dispari.
+  - Key: hint.declared_digit_even_position
+    Translations:
+    - LanguageCode: en
+      Text: The digit {0} is in an even-numbered position.
+    - LanguageCode: it
+      Text: La cifra {0} si trova in una posizione pari.
+  - Key: hint.parity_analysis_positions
+    Translations:
+    - LanguageCode: en
+      Text: The digits at positions {0} are even, while those at positions {1} are odd.
+    - LanguageCode: it
+      Text: Le cifre nelle posizioni {0} sono pari, mentre quelle nelle posizioni {1} sono dispari.
+  - Key: hint.range
+    Translations:
+    - LanguageCode: en
+      Text: The code is between {0} and {1}.
+    - LanguageCode: it
+      Text: "Il codice \xE8 compreso tra {0} e {1}."
+  - Key: hint.large_range_above
+    Translations:
+    - LanguageCode: en
+      Text: The code is greater than or equal to {0}.
+    - LanguageCode: it
+      Text: "Il codice \xE8 maggiore o uguale a {0}."
+  - Key: hint.large_range_below
+    Translations:
+    - LanguageCode: en
+      Text: The code is less than {0}.
+    - LanguageCode: it
+      Text: "Il codice \xE8 minore di {0}."
+  - Key: hint.forbidden_digit
+    Translations:
+    - LanguageCode: en
+      Text: The digit {0} does not appear in the code.
+    - LanguageCode: it
+      Text: La cifra {0} non compare nel codice.
+  - Key: hint.equal_partial_sum_single
+    Translations:
+    - LanguageCode: en
+      Text: The digit at position {0} equals the sum of the other four digits.
+    - LanguageCode: it
+      Text: "La cifra in posizione {0} \xE8 uguale alla somma delle altre quattro cifre."
+  - Key: hint.equal_partial_sum_pair_rest
+    Translations:
+    - LanguageCode: en
+      Text: The sum of the digits at positions {0} and {1} equals the sum of the other three.
+    - LanguageCode: it
+      Text: "La somma delle cifre nelle posizioni {0} e {1} \xE8 uguale alla somma delle altre tre."
+  - Key: hint.equal_partial_sum_pairs
+    Translations:
+    - LanguageCode: en
+      Text: The sum of the digits at positions {0} and {1} equals the sum of those at positions {2} and {3}.
+    - LanguageCode: it
+      Text: "La somma delle cifre nelle posizioni {0} e {1} \xE8 uguale alla somma di quelle nelle posizioni {2} e {3}."
+  - Key: hint.existing_partial_sum
+    Translations:
+    - LanguageCode: en
+      Text: There are three digits in the code such that the sum of two equals the third.
+    - LanguageCode: it
+      Text: "Esistono tre cifre del codice tali che la somma di due \xE8 uguale alla terza."
+  - Key: hint.existing_partial_abs_diff
+    Translations:
+    - LanguageCode: en
+      Text: There are three digits in the code such that the absolute difference between two equals the third.
+    - LanguageCode: it
+      Text: "Esistono tre cifre del codice tali che la differenza assoluta tra due \xE8 uguale alla terza."
