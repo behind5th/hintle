@@ -25,7 +25,7 @@ Play on itch.io:
 https://behind5th.itch.io/hintle
 
 Play in browser:
-https://behind5th.github.io/hintle/ *(coming soon)*
+**[Play Hintle](https://behind5th.github.io/hintle/)**
 
 ## Tech
 
